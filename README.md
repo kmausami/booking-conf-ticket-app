@@ -93,16 +93,15 @@ booking-conf-ticket-app/
 ├── start.sh              # Quick start script (Unix)
 ├── start.bat             # Quick start script (Windows)
 ├── README.md             # This file
+├── LICENSE               # MIT License
 ├── .gitignore            # Git ignore rules
-├── static/               # Frontend files
-│   ├── index.html        # Conference listing page
-│   ├── booking.html      # Individual booking page
-│   ├── styles.css        # CSS styling
-│   ├── conferences.js    # Conference list logic
-│   └── booking.js        # Booking form logic
-├── main.go               # Original CLI version
-├── helper.go             # Validation helpers
-└── chapters/             # Tutorial files (optional)
+├── GETTING_STARTED.md    # Quick start guide
+└── static/               # Frontend files
+    ├── index.html        # Conference listing page
+    ├── booking.html      # Individual booking page
+    ├── styles.css        # CSS styling
+    ├── conferences.js    # Conference list logic
+    └── booking.js        # Booking form logic
 ```
 
 ## 🔌 API Endpoints
