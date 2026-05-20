@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Conference Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-link">← Back to Conferences</a>
+            <h1 id="conferenceTitle">Loading...</h1>
+            <p class="subtitle" id="conferenceSubtitle"></p>
+        </header>
+
+        <div class="conference-info-card" id="conferenceInfo" style="display: none;">
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="icon">📅</span>
+                    <div>
+                        <div class="info-label">Date</div>
+                        <div class="info-value" id="confDate"></div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="icon">📍</span>
+                    <div>
+                        <div class="info-label">Location</div>
+                        <div class="info-value" id="confLocation"></div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="icon">🎫</span>
+                    <div>
+                        <div class="info-label">Available Tickets</div>
+                        <div class="info-value" id="confAvailable"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="booking-section">
+            <h2>Book Your Tickets</h2>
+            
+            <form id="bookingForm">
+                <input type="hidden" id="conferenceId" name="conferenceId">
+                
+                <div class="form-group">
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" required minlength="2" placeholder="Enter your first name">
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" required minlength="2" placeholder="Enter your last name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="tickets">Number of Tickets *</label>
+                    <input type="number" id="tickets" name="tickets" required min="1" placeholder="How many tickets?">
+                </div>
+
+                <button type="submit" class="btn-primary" id="submitBtn">
+                    <span class="btn-text">Book Tickets</span>
+                    <span class="btn-loader" style="display: none;">Booking...</span>
+                </button>
+            </form>
+
+            <div id="message" class="message" style="display: none;"></div>
+        </div>
+
+        <div class="bookings-section">
+            <h2>Recent Bookings</h2>
+            <div id="bookingsList" class="bookings-list">
+                <p class="no-bookings">No bookings yet. Be the first to book!</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with Go & ❤️ | <a href="https://golang.org" target="_blank">Learn Go</a></p>
+        </footer>
+    </div>
+
+    <script src="booking.js"></script>
+</body>
+</html>
